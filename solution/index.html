@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>椿堂小馆 · 围桌午饭</title>
+<link rel="stylesheet" href="counter.css"></head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#top"><span aria-hidden="true">椿</span><b>椿堂小馆<small>CHUN TANG　·　食堂</small></b></a>
+<nav><button data-do="goods">后厨余量</button><a href="#history">已下单 <b id="billCount">0</b></a><strong>07 桌</strong></nav>
+</div></header>
+<main id="top" class="wrap">
+<div class="layout">
+<section class="menu">
+<div class="banner">
+<div><div class="kicker">今日午市　｜　堂食自助点单</div><h1>正好，开饭啦。</h1><button data-do="rules">主食搭小碟或饮品，自动优选　↗</button></div>
+<svg viewBox="0 0 225 162" aria-hidden="true">
+<g fill="none" stroke="#ffeabc" stroke-width="5" stroke-linecap="round"><path d="M64 48Q51 39 63 27T66 8M91 42q-9-9 1-17t2-20M116 43q-10-7 0-17t3-13"/></g>
+<g stroke="#2c3222" stroke-width="6" stroke-linecap="round"><path d="m120 84 91-69m-75 74 81-48"/></g>
+<path d="M20 79Q24 57 50 56q10-14 32-7 20-9 32 6 29-4 37 25z" fill="#fff6de" stroke="#2c3222" stroke-width="4"/>
+<g fill="#2c3222"><circle cx="68" cy="64" r="3"/><circle cx="102" cy="64" r="3"/></g><path d="M78 66q6 10 15 0" fill="none" stroke="#2c3222" stroke-width="3"/>
+<path d="M10 77h154q-9 53-54 58l8 10H55l8-10Q20 130 10 77Z" fill="#ffcf68" stroke="#2c3222" stroke-width="4"/>
+<path d="M15 89h142M22 99h128" fill="none" stroke="#c43a1d" stroke-width="4"/>
+<path d="m181 110 6 16 15 6-15 5-6 15-6-15-14-5 14-6z" fill="#ffcf68"/>
+</svg>
+</div>
+<div class="ribbon"><h2>来点什么？</h2><span>点击餐品选饭量和用餐人</span></div>
+<div id="tabs" role="group" aria-label="菜品分类"></div>
+<div id="shelf"></div>
+</section>
+<aside id="basket" tabindex="-1">
+<div class="paper">
+<div class="ribbon"><h2>这一桌 <small id="items"></small></h2><button data-do="rules">搭配规则 ↗</button></div>
+<div id="mode"></div>
+<div id="lines"></div>
+<div id="savings"></div>
+<div id="sum"></div>
+<button class="hot" id="check" data-do="check">核对点单</button>
+<p class="muted centered">仅模拟堂食，刷新清空，不产生费用</p>
+</div>
+</aside>
+</div>
+<section id="history" tabindex="-1">
+<div class="ribbon"><h2>今日小票</h2><button class="plain" data-do="download" id="export">↓　下载餐桌记录</button></div>
+<div id="orders"></div>
+</section>
+<footer><span>椿堂小馆 · 07 桌</span><a href="#top">继续点餐 ↑</a></footer>
+</main>
+<a id="mobile" href="#basket"></a>
+<dialog aria-labelledby="head"><div class="ribbon"><h2 id="head"></h2><button class="cross" aria-label="关闭" data-do="close">×</button></div><div id="pop"></div></dialog>
+<div id="status" role="status" hidden></div>
+<script src="../input/menu.js"></script><script src="kitchen.js"></script><script src="plates.js"></script><script src="service.js"></script>
+</body></html>
